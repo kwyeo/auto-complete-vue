@@ -1,17 +1,16 @@
 <template>
   <div id="app">
-    <img alt="Vue logo" src="./assets/logo.png">
-    <HelloWorld msg="Welcome to Your Vue.js App"/>
+    <AutoMain/>
   </div>
 </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
+import AutoMain from './views/AutoMain.vue';
 
 export default {
   name: 'App',
   components: {
-    HelloWorld
+    AutoMain
   }
 }
 </script>
